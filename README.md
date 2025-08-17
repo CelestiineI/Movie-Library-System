@@ -1,5 +1,5 @@
 1.	Overview: 
-This project involved the data cleaning, exploration, and visualization of the data using Python and R scripts; development was carried out in Jupyter Notebook and RStudio. The objectives were to enhance data readability, handle missing values, and prepare the dataset for effective visualization.
+This project involved data cleaning, exploration, and visualization of data using Python and R scripts; development was carried out in Jupyter Notebook and RStudio. The objectives were to enhance data readability, handle missing values, and prepare the dataset for effective visualization.
 
 2.	Perquisites:  Python and RStudio installed
 
